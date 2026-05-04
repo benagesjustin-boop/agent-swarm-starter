@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Local secrets / config (do not commit)
+.env
+.env.local
+.env.*.local
+config.local.*
+*.key
+*.pem
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts
+*.tsbuildinfo
+coverage/

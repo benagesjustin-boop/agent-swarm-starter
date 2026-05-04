@@ -1,0 +1,29 @@
+{
+  "name": "agent-swarm-starter",
+  "version": "0.1.0",
+  "description": "Batteries-included template for multi-agent systems with Claude API and MCP. Bilingual ES/EN.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Adrian Benages",
+  "scripts": {
+    "example:research": "tsx examples/research-and-write.ts",
+    "example:loop": "tsx examples/feedback-loop.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["claude", "anthropic", "agents", "mcp", "ai", "template", "starter", "bilingual"]
+}

@@ -1,0 +1,11 @@
+# Agent Swarm Starter — Local Configuration Template
+#
+# Copy this file to a local secrets file (NOT committed) and fill in your values.
+# Suggested local filename: see README "Setup" section.
+#
+# Required:
+ANTHROPIC_KEY=your-anthropic-api-credential-here
+#
+# Optional:
+DEFAULT_MODEL=claude-haiku-4-5-20251001
+LOG_LEVEL=info
