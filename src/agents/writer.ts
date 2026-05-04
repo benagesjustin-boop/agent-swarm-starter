@@ -7,7 +7,9 @@ Rules:
 - Write in the language of the research topic (auto-detect)
 - Cite claims inline as [N] referencing the claim index
 - Keep prose tight, no filler
-- Return ONLY valid JSON matching the schema`;
+- Return ONLY valid JSON matching the schema
+- In the JSON body field, escape all newlines as \\n — do NOT use literal newlines inside the JSON string
+- Keep body under 400 words to ensure complete JSON output`;
 
 const SCHEMA_HINT = `{ "title": string, "body": string (markdown), "word_count": integer }`;
 

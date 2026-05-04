@@ -1,0 +1,15 @@
+flowchart TD
+    topic([topic: string]) --> R[Researcher Agent<br/>system: produce verifiable claims]
+    R -->|ResearchOutput<br/>claims, summary<br/>zod-validated| W[Writer Agent<br/>system: research → draft]
+    W -->|Draft<br/>title, body, word_count| C[Critic Agent<br/>system: score 0-10<br/>ready_to_ship?]
+    C -->|Critique<br/>score, weaknesses, ready_to_ship| D{ready_to_ship?<br/>OR score >= 8<br/>OR i >= max_iterations}
+    D -->|yes| Ship([ship 🚀])
+    D -->|no| W2[Writer<br/>with previous critique<br/>as revision context]
+    W2 --> C
+
+    style R fill:#e3f2fd,stroke:#1976d2
+    style W fill:#fff3e0,stroke:#f57c00
+    style W2 fill:#fff3e0,stroke:#f57c00
+    style C fill:#fce4ec,stroke:#c2185b
+    style Ship fill:#c8e6c9,stroke:#388e3c
+    style D fill:#fff9c4,stroke:#f9a825

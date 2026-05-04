@@ -18,3 +18,13 @@ config.local.*
 # Build artifacts
 *.tsbuildinfo
 coverage/
+
+# Private launch drafts (do not commit)
+LAUNCH.md
+
+# Draft READMEs (replace canonical READMEs after smoke pass, then delete drafts)
+README.draft.md
+README.es.draft.md
+
+# Asciicast intermediate file (keep gif, drop cast)
+assets/*.cast
