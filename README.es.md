@@ -59,7 +59,7 @@ Tres agentes. Un orquestador. El crítico decide cuándo parar — no el escrito
 ## Quickstart
 
 ```bash
-git clone https://github.com/<tu-handle>/agent-swarm-starter.git
+git clone https://github.com/benagesjustin-boop/agent-swarm-starter.git
 cd agent-swarm-starter
 npm install
 cp config-template.txt .env

@@ -59,7 +59,7 @@ Three agents. One orchestrator. The critic decides termination — not the write
 ## Quickstart
 
 ```bash
-git clone https://github.com/<your-handle>/agent-swarm-starter.git
+git clone https://github.com/benagesjustin-boop/agent-swarm-starter.git
 cd agent-swarm-starter
 npm install
 cp config-template.txt .env
